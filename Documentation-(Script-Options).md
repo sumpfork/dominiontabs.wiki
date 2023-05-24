@@ -154,7 +154,7 @@ Divider Tab:
                         will revert to left when tab_side is full since there
                         is no edge in that case). (default: left)
   --tabwidth TABWIDTH   Width in cm of stick-up tab (ignored if --tab_side is
-                        'full' or --tabs_only is used). (default: 4.0)
+                        'full' or --tabs-only is used). (default: 4.0)
   --cost {tab,body-top,hide}
                         Where to display the card cost; may be set to 'hide'
                         to indicate it should not be displayed, or given
