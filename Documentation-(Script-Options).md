@@ -1,6 +1,6 @@
 ```
 usage: dominion_dividers [-h] [--outfile OUTFILE] [--papersize PAPERSIZE]
-                         [--language {it,fr,en_us,nl_du,de,cz,es}]
+                         [--language {fr,es,cz,de,it,nl_du,en_us}]
                          [--font-dir FONT_DIR]
                          [--orientation {horizontal,vertical}] [--size SIZE]
                          [--sleeved] [--order {expansion,global,colour,cost}]
@@ -18,22 +18,19 @@ usage: dominion_dividers [-h] [--outfile OUTFILE] [--papersize PAPERSIZE]
                          [--centre-expansion-dividers]
                          [--full-expansion-dividers]
                          [--expansion-dividers-long-name]
-                         [--expansions [EXPANSIONS [EXPANSIONS ...]]]
-                         [--fan [FAN [FAN ...]]]
-                         [--exclude-expansions [EXCLUDED [EXCLUDED ...]]]
+                         [--expansions [EXPANSIONS ...]] [--fan [FAN ...]]
+                         [--exclude-expansions [EXCLUDED ...]]
                          [--edition {1,2,latest,upgrade,removed,all}]
                          [--upgrade-with-expansion]
                          [--base-cards-with-expansion] [--group-special]
-                         [--group-kingdom]
-                         [--group-global [GROUP_GLOBAL [GROUP_GLOBAL ...]]]
+                         [--group-kingdom] [--group-global [GROUP_GLOBAL ...]]
                          [--no-trash] [--curse10] [--start-decks]
                          [--include-blanks INCLUDE_BLANKS] [--exclude-events]
                          [--exclude-landmarks] [--exclude-projects]
                          [--exclude-ways] [--exclude-traits]
-                         [--only-type-any [ONLY_TYPE_ANY [ONLY_TYPE_ANY ...]]]
-                         [--only-type-all [ONLY_TYPE_ALL [ONLY_TYPE_ALL ...]]]
-                         [--wrapper] [--pull-tab] [--tent]
-                         [--head {tab,strap,cover,none}]
+                         [--only-type-any [ONLY_TYPE_ANY ...]]
+                         [--only-type-all [ONLY_TYPE_ALL ...]] [--wrapper]
+                         [--pull-tab] [--tent] [--head {tab,strap,cover,none}]
                          [--tail {tab,strap,cover,folder,none}]
                          [--head-facing {front,back}]
                          [--tail-facing {front,back}]
@@ -78,7 +75,7 @@ Basic Divider Options:
                         'A4', or 'LETTER'. If not specified, it will default
                         to system defaults, and if the system defaults are not
                         found, then to 'LETTER'. (default: None)
-  --language {it,fr,en_us,nl_du,de,cz,es}, -l {it,fr,en_us,nl_du,de,cz,es}
+  --language {fr,es,cz,de,it,nl_du,en_us}, -l {fr,es,cz,de,it,nl_du,en_us}
                         Language of divider text. (default: en_us)
   --font-dir FONT_DIR   A directory path to scan for font files, preferring
                         them over fonts in the domdiv package (default: None)
@@ -210,7 +207,7 @@ Expansion Dividers:
 Divider Selection:
   What expansions are used, and grouping of dividers.
 
-  --expansions [EXPANSIONS [EXPANSIONS ...]], --expansion [EXPANSIONS [EXPANSIONS ...]]
+  --expansions [EXPANSIONS ...], --expansion [EXPANSIONS ...]
                         Limit dividers to only the specified expansions. If no
                         limits are set, then the latest expansions are
                         included. Expansion names can also be given in the
@@ -238,8 +235,7 @@ Divider Selection:
                         renaissance, seaside1stEdition,
                         seaside1stEditionRemoved, seaside2ndEdition,
                         seaside2ndEditionUpgrade (default: None)
-  --fan [FAN [FAN ...]]
-                        Add dividers from the specified fan made expansions.
+  --fan [FAN ...]       Add dividers from the specified fan made expansions.
                         If this option is not used, no fan expansions will be
                         included. Fan made expansion names can also be given
                         in the language specified by the --language parameter.
@@ -251,7 +247,7 @@ Divider Selection:
                         seq, and '[!seq]' matches any character not in seq.
                         Choices available in all languages include: animals
                         (default: None)
-  --exclude-expansions [EXCLUDED [EXCLUDED ...]], --exclude-expansion [EXCLUDED [EXCLUDED ...]]
+  --exclude-expansions [EXCLUDED ...], --exclude-expansion [EXCLUDED ...]
                         Limit dividers to not include the specified
                         expansions. Useful if you want all the expansions,
                         except for one or two. If an expansion is explicitly
@@ -293,7 +289,7 @@ Divider Selection:
   --group-kingdom       Group cards that have randomizers into the expansion,
                         and those that don't have randomizers into the
                         expansion's 'Extra' section. (default: False)
-  --group-global [GROUP_GLOBAL [GROUP_GLOBAL ...]]
+  --group-global [GROUP_GLOBAL ...]
                         Group all cards of the specified types across all
                         expansions into one 'Extras' divider. This may be
                         called multiple times. Values are not case sensitive.
@@ -322,7 +318,7 @@ Divider Selection:
   --exclude-traits      Group all 'Trait' cards across all expansions into one
                         divider.Same as '--group-global traits' (default:
                         False)
-  --only-type-any [ONLY_TYPE_ANY [ONLY_TYPE_ANY ...]], --only-type [ONLY_TYPE_ANY [ONLY_TYPE_ANY ...]], --type-any [ONLY_TYPE_ANY [ONLY_TYPE_ANY ...]]
+  --only-type-any [ONLY_TYPE_ANY ...], --only-type [ONLY_TYPE_ANY ...], --type-any [ONLY_TYPE_ANY ...]
                         Limit dividers to only those with the specified types.
                         A divider is kept if ANY of the provided types are
                         associated with the divider. Default is all types are
@@ -338,7 +334,7 @@ Divider Selection:
                         shelters, spirit, start deck, state, states,
                         townsfolk, trait, traits, trash, traveller, treasure,
                         victory, way, ways, wizard, zombie (default: None)
-  --only-type-all [ONLY_TYPE_ALL [ONLY_TYPE_ALL ...]], --type-all [ONLY_TYPE_ALL [ONLY_TYPE_ALL ...]]
+  --only-type-all [ONLY_TYPE_ALL ...], --type-all [ONLY_TYPE_ALL ...]
                         Limit dividers to only those with the specified types.
                         A divider is kept if ALL of the provided types are
                         associated with the divider. Any type with a space in
@@ -526,9 +522,8 @@ Miscellaneous:
 Source can be found at 'https://github.com/sumpfork/dominiontabs'. An online
 version can be found at 'http://domdiv.bgtools.net/'.
 
-Args that start with '--' (eg. --outfile) can also be set in a config file
-(specified via -c). Config file syntax allows: key=value, flag=true,
-stuff=[a,b,c] (for details, see syntax at https://goo.gl/R74nmi). If an arg is
-specified in more than one place, then commandline values override config file
-values which override defaults.
+Args that start with '--' can also be set in a config file (specified via -c).
+Config file syntax allows: key=value, flag=true, stuff=[a,b,c] (for details,
+see syntax at https://goo.gl/R74nmi). In general, command-line values override
+config file values which override defaults.
 ```
