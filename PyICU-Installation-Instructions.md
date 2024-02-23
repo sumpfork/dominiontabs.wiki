@@ -1,4 +1,4 @@
-Below are the steps required to install the optional `PyICU` [library](https://pypi.org/project/PyICU/) which is required for correct language aware alphabetical card dividers sorting.
+Below are the steps required to install the optional `PyICU` library which is required for correct language aware alphabetical card dividers sorting. Find the detailed instructions as [PyICU homepage](https://gitlab.pyicu.org/main/pyicu).
 
 ### Ubuntu
 ```
