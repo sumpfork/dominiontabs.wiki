@@ -1,5 +1,4 @@
 ```
-** Warning: PyICU library not found. The dividers will be ordered by default sort key (might not be the correct alphabetical order for the selected language).
 usage: dominion_dividers [-h] [--outfile OUTFILE] [--papersize PAPERSIZE]
                          [--language {it,en_us,fr,nl_nl,es,cs,de}]
                          [--font-dir FONT_DIR]
@@ -60,6 +59,7 @@ usage: dominion_dividers [-h] [--outfile OUTFILE] [--papersize PAPERSIZE]
                          [--info] [--info-all] [--preview]
                          [--preview-resolution PREVIEW_RESOLUTION]
                          [--cardlist CARDLIST] [-c C] [-w W]
+                         [--log-level {TRACE,DEBUG,INFO,WARNING,ERROR,CRITICAL}]
 
 Generate Dominion Dividers
 
@@ -140,7 +140,7 @@ Divider Tab:
                         --tab_side, then the rest of the tabs will be evenly
                         spaced until ending on the opposite side. Then the
                         cycle repeats. May be overriden by some options of
-                        --tab_side. (default: 1)
+                        --tab_side. (default: 2)
   --tab-serpentine      Affects the order of tabs. When not selected, tabs
                         will progress from the starting side (left/right) to
                         the opposite side (right/left), and then repeat (e.g.,
@@ -519,6 +519,8 @@ Miscellaneous:
                         this file. (default: None)
   -w W                  Write out the given options to the specified
                         configuration file. (default: None)
+  --log-level {TRACE,DEBUG,INFO,WARNING,ERROR,CRITICAL}
+                        Set the logging level. (default: WARNING)
 
 Source can be found at 'https://github.com/sumpfork/dominiontabs'. An online
 version can be found at 'http://domdiv.bgtools.net/'.
