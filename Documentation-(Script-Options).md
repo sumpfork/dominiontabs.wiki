@@ -1,6 +1,6 @@
 ```
 usage: dominion_dividers [-h] [--outfile OUTFILE] [--papersize PAPERSIZE]
-                         [--language {it,en_us,fr,nl_nl,es,cs,de}]
+                         [--language {fr,it,nl_nl,es,de,en_us,cs}]
                          [--font-dir FONT_DIR]
                          [--orientation {horizontal,vertical}] [--size SIZE]
                          [--sleeved] [--order {expansion,global,colour,cost}]
@@ -76,7 +76,7 @@ Basic Divider Options:
                         'A4', or 'LETTER'. If not specified, it will default
                         to system defaults, and if the system defaults are not
                         found, then to 'LETTER'. (default: None)
-  --language {it,en_us,fr,nl_nl,es,cs,de}, -l {it,en_us,fr,nl_nl,es,cs,de}
+  --language {fr,it,nl_nl,es,de,en_us,cs}, -l {fr,it,nl_nl,es,de,en_us,cs}
                         Language of divider text. (default: en_us)
   --font-dir FONT_DIR   A directory path to scan for font files, preferring
                         them over fonts in the domdiv package (default: None)
