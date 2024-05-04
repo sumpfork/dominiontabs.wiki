@@ -222,15 +222,18 @@ Divider Selection:
                         example, 'dominion*' will match all expansions that
                         start with 'dominion'. Choices available in all
                         languages include: adventures, alchemy, allies, base,
-                        cornucopia, dark ages, dominion1stEdition,
-                        dominion1stEditionRemoved, dominion2ndEdition,
-                        dominion2ndEditionUpgrade, empires, extras, guilds,
-                        guilds-bigbox2-de, hinterlands1stEdition,
-                        hinterlands1stEditionRemoved, hinterlands2ndEdition,
-                        hinterlands2ndEditionUpgrade, intrigue1stEdition,
-                        intrigue1stEditionRemoved, intrigue2ndEdition,
-                        intrigue2ndEditionUpgrade, menagerie, nocturne,
-                        plunder, promo, promo-bigbox2-de,
+                        cornucopia1stEdition, cornucopia1stEditionRemoved,
+                        cornucopia2ndEditionUpgrade,
+                        cornucopiaAndGuilds2ndEdition, dark ages,
+                        dominion1stEdition, dominion1stEditionRemoved,
+                        dominion2ndEdition, dominion2ndEditionUpgrade,
+                        empires, extras, guilds-bigbox2-de, guilds1stEdition,
+                        guilds1stEditionRemoved, guilds2ndEditionUpgrade,
+                        hinterlands1stEdition, hinterlands1stEditionRemoved,
+                        hinterlands2ndEdition, hinterlands2ndEditionUpgrade,
+                        intrigue1stEdition, intrigue1stEditionRemoved,
+                        intrigue2ndEdition, intrigue2ndEditionUpgrade,
+                        menagerie, nocturne, plunder, promo, promo-bigbox2-de,
                         prosperity1stEdition, prosperity1stEditionRemoved,
                         prosperity2ndEdition, prosperity2ndEditionUpgrade,
                         renaissance, seaside1stEdition,
@@ -331,10 +334,11 @@ Divider Selection:
                         duration, event, events, expansion, fate, fort,
                         gathering, heirloom, hex, hexes, landmark, landmarks,
                         liaison, loot, looter, night, odyssey, prize, prizes,
-                        project, projects, reaction, reserve, ruins, shelter,
-                        shelters, spirit, start deck, state, states,
-                        townsfolk, trait, traits, trash, traveller, treasure,
-                        victory, way, ways, wizard, zombie (default: None)
+                        project, projects, reaction, reserve, reward, rewards,
+                        ruins, shelter, shelters, spirit, start deck, state,
+                        states, townsfolk, trait, traits, trash, traveller,
+                        treasure, victory, way, ways, wizard, zombie (default:
+                        None)
   --only-type-all [ONLY_TYPE_ALL ...], --type-all [ONLY_TYPE_ALL ...]
                         Limit dividers to only those with the specified types.
                         A divider is kept if ALL of the provided types are
@@ -347,10 +351,10 @@ Divider Selection:
                         fort, gathering, heirloom, hex, hexes, landmark,
                         landmarks, liaison, loot, looter, night, odyssey,
                         prize, prizes, project, projects, reaction, reserve,
-                        ruins, shelter, shelters, spirit, start deck, state,
-                        states, townsfolk, trait, traits, trash, traveller,
-                        treasure, victory, way, ways, wizard, zombie (default:
-                        None)
+                        reward, rewards, ruins, shelter, shelters, spirit,
+                        start deck, state, states, townsfolk, trait, traits,
+                        trash, traveller, treasure, victory, way, ways,
+                        wizard, zombie (default: None)
 
 Card Sleeves/Wrappers:
   Generating dividers that are card sleeves/wrappers.
