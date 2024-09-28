@@ -1,6 +1,6 @@
 ```
 usage: dominion_dividers [-h] [--outfile OUTFILE] [--papersize PAPERSIZE]
-                         [--language {de,nl_nl,es,fr,en_us,it,cs}]
+                         [--language {fr,cs,nl_nl,es,en_us,de,it}]
                          [--font-dir FONT_DIR]
                          [--orientation {horizontal,vertical}] [--size SIZE]
                          [--sleeved] [--order {expansion,global,colour,cost}]
@@ -76,7 +76,7 @@ Basic Divider Options:
                         'A4', or 'LETTER'. If not specified, it will default
                         to system defaults, and if the system defaults are not
                         found, then to 'LETTER'. (default: None)
-  --language {de,nl_nl,es,fr,en_us,it,cs}, -l {de,nl_nl,es,fr,en_us,it,cs}
+  --language {fr,cs,nl_nl,es,en_us,de,it}, -l {fr,cs,nl_nl,es,en_us,de,it}
                         Language of divider text. (default: en_us)
   --font-dir FONT_DIR   A directory path to scan for font files, preferring
                         them over fonts in the domdiv package (default: None)
@@ -236,7 +236,7 @@ Divider Selection:
                         menagerie, nocturne, plunder, promo, promo-bigbox2-de,
                         prosperity1stEdition, prosperity1stEditionRemoved,
                         prosperity2ndEdition, prosperity2ndEditionUpgrade,
-                        renaissance, seaside1stEdition,
+                        renaissance, risingSun, seaside1stEdition,
                         seaside1stEditionRemoved, seaside2ndEdition,
                         seaside2ndEditionUpgrade (default: None)
   --fan [FAN ...]       Add dividers from the specified fan made expansions.
@@ -299,8 +299,8 @@ Divider Selection:
                         called multiple times. Values are not case sensitive.
                         Choices available include: allies, ally, boon, boons,
                         event, events, hex, hexes, landmark, landmarks,
-                        project, projects, state, states, trait, traits, way,
-                        ways (default: None)
+                        project, projects, prophecies, prophecy, state,
+                        states, trait, traits, way, ways (default: None)
   --no-trash            Exclude Trash from cards. (default: False)
   --curse10             Package Curse cards into groups of ten cards.
                         (default: False)
@@ -333,12 +333,12 @@ Divider Selection:
                         boon, boons, castle, clash, command, curse, doom,
                         duration, event, events, expansion, fate, fort,
                         gathering, heirloom, hex, hexes, landmark, landmarks,
-                        liaison, loot, looter, night, odyssey, prize, prizes,
-                        project, projects, reaction, reserve, reward, rewards,
-                        ruins, shelter, shelters, spirit, start deck, state,
-                        states, townsfolk, trait, traits, trash, traveller,
-                        treasure, victory, way, ways, wizard, zombie (default:
-                        None)
+                        liaison, loot, looter, night, odyssey, omen, prize,
+                        prizes, project, projects, prophecies, prophecy,
+                        reaction, reserve, reward, rewards, ruins, shadow,
+                        shelter, shelters, spirit, start deck, state, states,
+                        townsfolk, trait, traits, trash, traveller, treasure,
+                        victory, way, ways, wizard, zombie (default: None)
   --only-type-all [ONLY_TYPE_ALL ...], --type-all [ONLY_TYPE_ALL ...]
                         Limit dividers to only those with the specified types.
                         A divider is kept if ALL of the provided types are
@@ -350,11 +350,12 @@ Divider Selection:
                         curse, doom, duration, event, events, expansion, fate,
                         fort, gathering, heirloom, hex, hexes, landmark,
                         landmarks, liaison, loot, looter, night, odyssey,
-                        prize, prizes, project, projects, reaction, reserve,
-                        reward, rewards, ruins, shelter, shelters, spirit,
-                        start deck, state, states, townsfolk, trait, traits,
-                        trash, traveller, treasure, victory, way, ways,
-                        wizard, zombie (default: None)
+                        omen, prize, prizes, project, projects, prophecies,
+                        prophecy, reaction, reserve, reward, rewards, ruins,
+                        shadow, shelter, shelters, spirit, start deck, state,
+                        states, townsfolk, trait, traits, trash, traveller,
+                        treasure, victory, way, ways, wizard, zombie (default:
+                        None)
 
 Card Sleeves/Wrappers:
   Generating dividers that are card sleeves/wrappers.
