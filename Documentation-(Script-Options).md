@@ -24,8 +24,9 @@ usage: dominion_dividers [-h] [--outfile OUTFILE] [--papersize PAPERSIZE]
                          [--edition {1,2,latest,upgrade,removed,all}]
                          [--upgrade-with-expansion]
                          [--base-cards-with-expansion] [--group-special]
-                         [--group-kingdom] [--group-global [GROUP_GLOBAL ...]]
-                         [--no-trash] [--curse10] [--start-decks]
+                         [--no-single-card-groups] [--group-kingdom]
+                         [--group-global [GROUP_GLOBAL ...]] [--no-trash]
+                         [--curse10] [--start-decks]
                          [--include-blanks INCLUDE_BLANKS] [--exclude-events]
                          [--exclude-landmarks] [--exclude-projects]
                          [--exclude-ways] [--exclude-traits]
@@ -294,6 +295,9 @@ Divider Selection:
                         Group cards that generally are used together (e.g.,
                         Shelters, Tournament and Prizes, Urchin/Mercenary,
                         etc.). (default: False)
+  --no-single-card-groups
+                        If there are any groups of cards with only one card in
+                        them, ungroup them. (default: False)
   --group-kingdom       Group cards that have randomizers into the expansion,
                         and those that don't have randomizers into the
                         expansion's 'Extra' section. (default: False)
