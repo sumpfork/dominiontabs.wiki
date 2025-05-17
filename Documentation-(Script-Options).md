@@ -3,7 +3,8 @@ usage: dominion_dividers [-h] [--outfile OUTFILE] [--papersize PAPERSIZE]
                          [--language {de,fr,es,nl_nl,cs,it,en_us}]
                          [--font-dir FONT_DIR]
                          [--orientation {horizontal,vertical}] [--size SIZE]
-                         [--sleeved] [--order {expansion,global,colour,cost}]
+                         [--sleeved]
+                         [--order {expansion,global,colour,cost,kingdom}]
                          [--front {card,rules,blank}]
                          [--back {card,rules,blank,none}] [--count] [--types]
                          [--tab-side {left,right,left-alternate,right-alternate,left-flip,right-flip,centre,full}]
@@ -87,12 +88,15 @@ Basic Divider Options:
                         '<%f>x<%f>' (size in cm), or 'normal' = '9.1x5.9', or
                         'sleeved' = '9.4x6.15'. (default: normal)
   --sleeved             Same as --size=sleeved. (default: False)
-  --order {expansion,global,colour,cost}
+  --order {expansion,global,colour,cost,kingdom}
                         Sort order for the dividers: 'global' will sort by
                         card name; 'expansion' will sort by expansion, then
-                        card name; 'colour' will sort by card type, then card
-                        name; 'cost' will sort by expansion, then card cost,
-                        then name. (default: expansion)
+                        card name; 'kingdom' will sort by expansion, then card
+                        name of all kingdom cards (with dividers), then card
+                        name of all non-kingdom cards; 'colour' will sort by
+                        card type, then card name; 'cost' will sort by
+                        expansion, then card cost, then name. (default:
+                        expansion)
 
 Divider Body:
   Changes what is displayed on the body of the dividers.
