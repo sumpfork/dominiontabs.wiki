@@ -19,10 +19,11 @@ usage: dominion_dividers [-h] [--outfile OUTFILE] [--papersize PAPERSIZE]
                          [--centre-expansion-dividers]
                          [--full-expansion-dividers]
                          [--expansion-dividers-long-name]
+                         [--expansion-dividers-multiple-icons]
                          [--expansions [EXPANSIONS ...]] [--fan [FAN ...]]
                          [--exclude-expansions [EXCLUDED ...]]
                          [--edition {1,2,latest,upgrade,removed,all}]
-                         [--upgrade-with-expansion]
+                         [--upgrade-with-expansion] [--removed-with-expansion]
                          [--base-cards-with-expansion] [--group-special]
                          [--no-single-card-groups] [--group-kingdom]
                          [--group-global [GROUP_GLOBAL ...]] [--no-trash]
@@ -209,6 +210,9 @@ Expansion Dividers:
                         expansion divider tab. Without this, the shorter
                         expansion name is used on the expansion divider tab.
                         (default: False)
+  --expansion-dividers-multiple-icons
+                        For sets with multiple editions, put both set icons on
+                        the expansion divider. (default: False)
 
 Divider Selection:
   What expansions are used, and grouping of dividers.
@@ -285,6 +289,9 @@ Divider Selection:
   --upgrade-with-expansion
                         Include any new edition upgrade cards with the
                         expansion being upgraded. (default: False)
+  --removed-with-expansion
+                        Include any cards removed from the 1st edition with
+                        the corresponding 2nd edition. (default: False)
   --base-cards-with-expansion
                         Print the base cards as part of the expansion (i.e., a
                         divider for 'Silver' will be printed as both a
