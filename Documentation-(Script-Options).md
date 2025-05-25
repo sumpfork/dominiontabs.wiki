@@ -233,7 +233,7 @@ Divider Selection:
                         languages include: adventures, alchemy, allies, base,
                         cornucopia1stEdition, cornucopia1stEditionRemoved,
                         cornucopia2ndEditionUpgrade,
-                        cornucopiaAndGuilds2ndEdition, dark ages,
+                        cornucopiaAndGuilds2ndEdition, darkAges,
                         dominion1stEdition, dominion1stEditionRemoved,
                         dominion2ndEdition, dominion2ndEditionUpgrade,
                         empires, extras, guilds-bigbox2-de, guilds1stEdition,
