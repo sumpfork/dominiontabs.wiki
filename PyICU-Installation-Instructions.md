@@ -26,9 +26,12 @@ eval "$(/usr/local/bin/brew shellenv)"
 # install libicu (keg-only)
 brew install pkg-config icu4c
 
-# let setup.py discover keg-only icu4c via pkg-config
+# let setup.py discover keg-only icu4c via pkg-config, intel macs:
 export PATH="/usr/local/opt/icu4c/bin:/usr/local/opt/icu4c/sbin:$PATH"
 export PKG_CONFIG_PATH="$PKG_CONFIG_PATH:/usr/local/opt/icu4c/lib/pkgconfig"
+# or for apple silicon macs:
+export PATH="/opt/homebrew/opt/icu4c/bin:/usr/local/opt/icu4c/sbin:$PATH"
+export PKG_CONFIG_PATH="$PKG_CONFIG_PATH:/opt/homebrew/opt/icu4c/lib/pkgconfig"
 
 # EITHER - when using a gcc-built CPython (e.g. from Homebrew)
 export CC="$(which gcc)" CXX="$(which g++)"
