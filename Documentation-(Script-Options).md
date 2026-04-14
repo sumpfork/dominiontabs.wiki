@@ -66,7 +66,7 @@ usage: dominion_dividers [-h] [--outfile OUTFILE] [--papersize PAPERSIZE]
 
 Generate Dominion Dividers
 
-optional arguments:
+options:
   -h, --help            show this help message and exit
 
 Basic Divider Options:
