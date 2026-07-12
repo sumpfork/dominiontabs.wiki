@@ -1,5 +1,3 @@
-# Generation Options
-
 ## Expansions
 
 ## Page
