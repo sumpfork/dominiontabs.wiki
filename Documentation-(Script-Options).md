@@ -347,13 +347,14 @@ Divider Selection:
                         action, allies, ally, artifact, attack, augur, blank,
                         boon, boons, castle, clash, command, curse, doom,
                         duration, event, events, expansion, fate, fort,
-                        gathering, heirloom, hex, hexes, landmark, landmarks,
-                        liaison, loot, looter, night, odyssey, omen, prize,
-                        prizes, project, projects, prophecies, prophecy,
-                        reaction, reserve, reward, rewards, ruins, shadow,
-                        shelter, shelters, spirit, start deck, state, states,
-                        townsfolk, trait, traits, trash, traveller, treasure,
-                        victory, way, ways, wizard, zombie (default: None)
+                        gathering, heirloom, hex, hexes, knight, landmark,
+                        landmarks, liaison, loot, looter, night, odyssey,
+                        omen, prize, prizes, project, projects, prophecies,
+                        prophecy, reaction, reserve, reward, rewards, ruins,
+                        shadow, shelter, shelters, spirit, start deck, state,
+                        states, townsfolk, trait, traits, trash, traveller,
+                        treasure, victory, way, ways, wizard, zombie (default:
+                        None)
   --only-type-all [ONLY_TYPE_ALL ...], --type-all [ONLY_TYPE_ALL ...]
                         Limit dividers to only those with the specified types.
                         A divider is kept if ALL of the provided types are
@@ -363,14 +364,14 @@ Divider Selection:
                         include: action, allies, ally, artifact, attack,
                         augur, blank, boon, boons, castle, clash, command,
                         curse, doom, duration, event, events, expansion, fate,
-                        fort, gathering, heirloom, hex, hexes, landmark,
-                        landmarks, liaison, loot, looter, night, odyssey,
-                        omen, prize, prizes, project, projects, prophecies,
-                        prophecy, reaction, reserve, reward, rewards, ruins,
-                        shadow, shelter, shelters, spirit, start deck, state,
-                        states, townsfolk, trait, traits, trash, traveller,
-                        treasure, victory, way, ways, wizard, zombie (default:
-                        None)
+                        fort, gathering, heirloom, hex, hexes, knight,
+                        landmark, landmarks, liaison, loot, looter, night,
+                        odyssey, omen, prize, prizes, project, projects,
+                        prophecies, prophecy, reaction, reserve, reward,
+                        rewards, ruins, shadow, shelter, shelters, spirit,
+                        start deck, state, states, townsfolk, trait, traits,
+                        trash, traveller, treasure, victory, way, ways,
+                        wizard, zombie (default: None)
 
 Card Sleeves/Wrappers:
   Generating dividers that are card sleeves/wrappers.
