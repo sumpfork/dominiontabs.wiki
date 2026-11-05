@@ -5,6 +5,7 @@ usage: dominion_dividers [-h] [--outfile OUTFILE] [--papersize PAPERSIZE]
                          [--orientation {horizontal,vertical}] [--size SIZE]
                          [--sleeved]
                          [--order {expansion,global,colour,cost,kingdom}]
+                         [--debt-cost DEBT_COST] [--potion-cost POTION_COST]
                          [--front {card,rules,blank}]
                          [--back {card,rules,blank,none}] [--count] [--types]
                          [--tab-side {left,right,left-alternate,right-alternate,left-flip,right-flip,centre,full}]
@@ -99,6 +100,12 @@ Basic Divider Options:
                         card type, then card name; 'cost' will sort by
                         expansion, then card cost, then name. (default:
                         expansion)
+  --debt-cost DEBT_COST
+                        Debt multiplier for weighted cost sorting; omitted by
+                        default. (default: None)
+  --potion-cost POTION_COST
+                        Potion multiplier for weighted cost sorting; omitted
+                        by default. (default: None)
 
 Divider Body:
   Changes what is displayed on the body of the dividers.
