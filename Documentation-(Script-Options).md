@@ -1,6 +1,6 @@
 ```
 usage: dominion_dividers [-h] [--outfile OUTFILE] [--papersize PAPERSIZE]
-                         [--language {en_us,cs,de,nl_nl,it,fr,es}]
+                         [--language {es,nl_nl,it,fr,en_us,de,cs}]
                          [--font-dir FONT_DIR]
                          [--orientation {horizontal,vertical}] [--size SIZE]
                          [--sleeved]
@@ -11,7 +11,8 @@ usage: dominion_dividers [-h] [--outfile OUTFILE] [--papersize PAPERSIZE]
                          [--tab-side {left,right,left-alternate,right-alternate,left-flip,right-flip,centre,full}]
                          [--tab-number TAB_NUMBER] [--tab-serpentine]
                          [--tab-name-align {left,right,centre,edge,center}]
-                         [--tabwidth TABWIDTH] [--cost {tab,body-top,hide}]
+                         [--tabwidth TABWIDTH] [--tabheight TABHEIGHT]
+                         [--cost {tab,body-top,hide}]
                          [--set-icon {tab,body-top,hide}] [--no-tab-artwork]
                          [--tab-artwork-opacity TAB_ARTWORK_OPACITY]
                          [--tab-artwork-resolution TAB_ARTWORK_RESOLUTION]
@@ -80,7 +81,7 @@ Basic Divider Options:
                         'A4', or 'LETTER'. If not specified, it will default
                         to system defaults, and if the system defaults are not
                         found, then to 'LETTER'. (default: None)
-  --language {en_us,cs,de,nl_nl,it,fr,es}, -l {en_us,cs,de,nl_nl,it,fr,es}
+  --language {es,nl_nl,it,fr,en_us,de,cs}, -l {es,nl_nl,it,fr,en_us,de,cs}
                         Language of divider text. (default: en_us)
   --font-dir FONT_DIR   A directory path to scan for font files, preferring
                         them over fonts in the domdiv package (default: None)
@@ -168,8 +169,18 @@ Divider Tab:
                         less likely to be hidden by the tab in front (edge
                         will revert to left when tab_side is full since there
                         is no edge in that case). (default: left)
-  --tabwidth TABWIDTH   Width in cm of stick-up tab (ignored if --tab_side is
-                        'full' or --tabs_only is used). (default: 4.0)
+  --tabwidth TABWIDTH   Width in cm of stick-up tab. If not given, defaults to
+                        4.0cm (or to the label width in label/tabs-only mode).
+                        When given, it also overrides the tab width in
+                        label/tabs-only mode (still ignored if --tab_side is
+                        'full'). (default: None)
+  --tabheight TABHEIGHT
+                        Height in cm of stick-up tab. If not given, defaults
+                        to 0.9cm (or to the label tab height in label/tabs-
+                        only mode). When given, it also overrides the tab
+                        height in label/tabs-only mode. For example, '--
+                        tabwidth 4.0 --tabheight 1.0' gives 40x10mm tabs.
+                        (default: None)
   --cost {tab,body-top,hide}
                         Where to display the card cost; may be set to 'hide'
                         to indicate it should not be displayed, or given
