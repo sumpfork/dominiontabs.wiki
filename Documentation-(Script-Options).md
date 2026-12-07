@@ -4,7 +4,7 @@ usage: dominion_dividers [-h] [--outfile OUTFILE] [--papersize PAPERSIZE]
                          [--font-dir FONT_DIR]
                          [--orientation {horizontal,vertical}] [--size SIZE]
                          [--sleeved]
-                         [--order {expansion,global,colour,cost,kingdom}]
+                         [--order {expansion,global,colour,cost,cost-alpha,kingdom}]
                          [--debt-cost DEBT_COST] [--potion-cost POTION_COST]
                          [--front {card,rules,blank}]
                          [--back {card,rules,blank,none}] [--count] [--types]
@@ -92,15 +92,16 @@ Basic Divider Options:
                         '<%f>x<%f>' (size in cm), or 'normal' = '9.1x5.9', or
                         'sleeved' = '9.4x6.15'. (default: normal)
   --sleeved             Same as --size=sleeved. (default: False)
-  --order {expansion,global,colour,cost,kingdom}
+  --order {expansion,global,colour,cost,cost-alpha,kingdom}
                         Sort order for the dividers: 'global' will sort by
                         card name; 'expansion' will sort by expansion, then
                         card name; 'kingdom' will sort by expansion, then card
                         name of all kingdom cards (with dividers), then card
                         name of all non-kingdom cards; 'colour' will sort by
                         card type, then card name; 'cost' will sort by
-                        expansion, then card cost, then name. (default:
-                        expansion)
+                        expansion, then card cost, then name; 'cost-alpha'
+                        will sort by cost, then name, mixing expansions.
+                        (default: expansion)
   --debt-cost DEBT_COST
                         Debt multiplier for weighted cost sorting; omitted by
                         default. (default: None)
