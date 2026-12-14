@@ -1,6 +1,6 @@
 ```
 usage: dominion_dividers [-h] [--outfile OUTFILE] [--papersize PAPERSIZE]
-                         [--language {es,nl_nl,it,fr,en_us,de,cs}]
+                         [--language {it,de,nl_nl,es,fr,en_us,cs}]
                          [--font-dir FONT_DIR]
                          [--orientation {horizontal,vertical}] [--size SIZE]
                          [--sleeved]
@@ -74,14 +74,14 @@ options:
 Basic Divider Options:
   Basic choices for the dividers.
 
-  --outfile OUTFILE, -o OUTFILE
+  --outfile, -o OUTFILE
                         The output file name. (default: dominion_dividers.pdf)
   --papersize PAPERSIZE
                         The size of paper to use; '<%f>x<%f>' (size in cm), or
                         'A4', or 'LETTER'. If not specified, it will default
                         to system defaults, and if the system defaults are not
                         found, then to 'LETTER'. (default: None)
-  --language {es,nl_nl,it,fr,en_us,de,cs}, -l {es,nl_nl,it,fr,en_us,de,cs}
+  --language, -l {it,de,nl_nl,es,fr,en_us,cs}
                         Language of divider text. (default: en_us)
   --font-dir FONT_DIR   A directory path to scan for font files, preferring
                         them over fonts in the domdiv package (default: None)
@@ -236,7 +236,7 @@ Expansion Dividers:
 Divider Selection:
   What expansions are used, and grouping of dividers.
 
-  --expansions [EXPANSIONS ...], --expansion [EXPANSIONS ...]
+  --expansions, --expansion [EXPANSIONS ...]
                         Limit dividers to only the specified expansions. If no
                         limits are set, then the latest expansions are
                         included. Expansion names can also be given in the
@@ -279,7 +279,7 @@ Divider Selection:
                         seq, and '[!seq]' matches any character not in seq.
                         Choices available in all languages include: animals
                         (default: None)
-  --exclude-expansions [EXCLUDED ...], --exclude-expansion [EXCLUDED ...]
+  --exclude-expansions, --exclude-expansion [EXCLUDED ...]
                         Limit dividers to not include the specified
                         expansions. Useful if you want all the expansions,
                         except for one or two. If an expansion is explicitly
@@ -356,7 +356,7 @@ Divider Selection:
   --exclude-traits      Group all 'Trait' cards across all expansions into one
                         divider.Same as '--group-global traits' (default:
                         False)
-  --only-type-any [ONLY_TYPE_ANY ...], --only-type [ONLY_TYPE_ANY ...], --type-any [ONLY_TYPE_ANY ...]
+  --only-type-any, --only-type, --type-any [ONLY_TYPE_ANY ...]
                         Limit dividers to only those with the specified types.
                         A divider is kept if ANY of the provided types are
                         associated with the divider. Default is all types are
@@ -374,7 +374,7 @@ Divider Selection:
                         states, townsfolk, trait, traits, trash, traveller,
                         treasure, victory, way, ways, wizard, zombie (default:
                         None)
-  --only-type-all [ONLY_TYPE_ALL ...], --type-all [ONLY_TYPE_ALL ...]
+  --only-type-all, --type-all [ONLY_TYPE_ALL ...]
                         Limit dividers to only those with the specified types.
                         A divider is kept if ALL of the provided types are
                         associated with the divider. Any type with a space in
